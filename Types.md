@@ -4,7 +4,7 @@
 
 ### Number
 
-A pass-by-value object representing a real number. This type is volatile and every operation creates a new __Number__ object.
+A pass-by-value object representing a real number. This type is volatile and every operation creates a new __Number__ object. __Number__ objects are used for _Boolean__ values where `0` implies `false` and `1` implies `true`. In a _Boolean_ expression, __Number__ objects with the value of `0` are falsy and all other values are truthy.
 
 ### String
 
