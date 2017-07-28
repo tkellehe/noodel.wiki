@@ -9,7 +9,7 @@ This Wiki currently does not reflect how _Noodel_ actually works and is merely a
 
 _Noodel_ is a code-golfing language designed for ASCII animation code-golfing challenges.
 
- * [Code Page]()
+ * [Code Page](https://github.com/tkellehe/noodel/wiki/Code-Page)
  * [Memory Model]()
  * [Literals]()
  * [Types]()
