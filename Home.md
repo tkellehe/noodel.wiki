@@ -1,0 +1,17 @@
+---
+### Warning!!!
+This Wiki currently does not reflect how _Noodel_ actually works and is merely a reference point for how everything will work.
+---
+
+# Noodel
+
+_Noodel_ is a code-golfing language designed for ASCII animation code-golfing challenges.
+
+ * [Code Page]()
+ * [Memory Model]()
+ * [Literals]()
+ * [Types]()
+ * [IO]()
+ * [Loops]()
+ * [Expressions]()
+ * [Compression]()
