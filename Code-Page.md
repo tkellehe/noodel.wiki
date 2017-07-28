@@ -1,4 +1,6 @@
-### Encoding _(unsupported)_
+## Encoding
+
+ > unsupported
 
 _Noodel_ uses its very own encoding where each character maps to a particular value.
 
