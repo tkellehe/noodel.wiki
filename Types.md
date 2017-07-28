@@ -8,7 +8,7 @@ A pass-by-value object representing a real number. This type is volatile and eve
 
 ### String
 
-A pass-by-value object representing an array of characters. This type is volatile and every operation creates a new __String__ object.
+A pass-by-value object representing an array of characters. This type is volatile and every operation creates a new __String__ object. In a _Boolean_ expression, empty __String__
 
 ### Array
 
