@@ -7,8 +7,8 @@
 _Noodel_ is a code-golfing language designed for ASCII animation code-golfing challenges.
 
  * [Code Page](https://github.com/tkellehe/noodel/wiki/Code-Page)
- * [Literals]()
  * [Memory Model]()
+ * [Literals]()
  * [Types]()
  * [IO]()
  * [Loops]()
