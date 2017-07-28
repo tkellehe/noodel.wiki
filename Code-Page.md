@@ -1,4 +1,4 @@
-# Code Page
+# Code Page _(unsupported)_
 
 _Noodel_ uses its very own encoding where each character maps to a particular value.
 
