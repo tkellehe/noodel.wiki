@@ -1,9 +1,6 @@
----
-### Warning!!!
-
-This Wiki currently does not reflect how _Noodel_ actually works and is merely a reference point for how everything will work.
-
----
+ > ### Warning!!!
+ > 
+ > This Wiki currently does not reflect how _Noodel_ actually works and is merely a reference point for how everything will work.
 
 # Noodel
 
