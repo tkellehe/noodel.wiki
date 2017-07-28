@@ -12,4 +12,4 @@ A pass-by-value object representing an array of characters. This type is volatil
 
 ### Array
 
-A pass-by-reference object representing an array that contains any of the possible types. This type is merely mutated by operations which allows for state to be stored with the __Array__ object. Note that even the stack is one of these __Array__ objects. This means that when printed to the screen as it is modified the [modifications will be visible](). In a _Boolean_ expression, an empty __Array__ object is considered falsy and everything else is considered truthy.
+A pass-by-reference object representing an array that contains any of the possible types. This type is merely mutated by operations which allows for state to be stored with the __Array__ object. This means that when printed to the screen as it is modified the [modifications will be visible](). In a _Boolean_ expression, an empty __Array__ object is considered falsy and everything else is considered truthy. Note that even the stack is one of these __Array__ objects.
