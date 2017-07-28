@@ -4,7 +4,7 @@
 
 # Noodel
 
-_Noodel_ is a code-golfing language designed for ASCII animation code-golfing challenges.
+_Noodel_ (pronounced _"Noodle"_) is a code-golfing language designed for ASCII animation code-golfing challenges.
 
  * [Code Page](https://github.com/tkellehe/noodel/wiki/Code-Page)
  * [Memory Model]()
