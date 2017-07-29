@@ -8,7 +8,7 @@ _Noodel_ (pronounced _"Noodle"_) is a code-golfing language designed for ASCII a
 
  * [Code Page](https://github.com/tkellehe/noodel/wiki/Code-Page)
  * [Types](https://github.com/tkellehe/noodel/wiki/Types)
- * [Memory Model]()
+ * [Memory Model](https://github.com/tkellehe/noodel/wiki/Memory-Model)
  * [Literals]()
  * [IO]()
  * [Loops]()
