@@ -4,7 +4,59 @@
 
 ### Numbers
 
-__Number__ literals have several different ways of instantiation.
+__Number__ objects are created by converting a __String__ literal into a numeric value. This is done using the `ȥ` token which will take the top of the stack and convert the object into a numeric value and push on a __Number__ object. Now, if the following script is ran `“-10.5”ȥ` then the output will not be `-10.5` but instead the number `1073579251` will created. This is because the _printable_ characters from `¤` to `~` represent digits for a base 95 number. Therein, to create the number `10` it is `“*”ȥ`.
+
+For negative numbers, the token `Ȥ` can be used instead. This will either turn a number negative or convert a __String__ object into a __Number__ as a negative number using base 95 conversion. In order to get decimal numbers, the character `¶` can be used which will be counted as the decimal point. (Currently all other `¶` will be ignored).
+
+#### Simple Number Golfing
+
+Since a number will always be a string followed by either `ȥ` or `Ȥ`, these tokens will consume all _printable_ characters preceding up to a _non-printable_ character or the start of the program. The single `¶` is just a decimal by itself therein will produce zero. So, instead _Noodel_ will interpret as the value `0.5` or the string `¶%`. Since `¤ȥ` and `¤Ȥ` both produce zero, _Noodel_ will interpret `¤Ȥ` as `100` or the string `!%`. To make use of even more `¤` spaces being present that do not change the resulting value, the following is done:
+
+```
+¤ȥ   => 0
+¤¤ȥ  => 1000
+¤¤¤ȥ => 10000
+...
+¤Ȥ   => 100
+¤¤Ȥ  => -1000
+¤¤¤Ȥ => -10000
+...
+```
+
+To go even further:
+```
+¤"ȥ   => "ȥ * 100   # Where the `"` can be any base 95 number.
+¤¤"ȥ  => "ȥ * 1000  # Where the `"` can be any base 95 number.
+¤¤¤"ȥ => "ȥ * 10000 # Where the `"` can be any base 95 number.
+...
+¤"Ȥ   => "Ȥ * -100   # Where the `"` can be any base 95 number.
+¤¤"Ȥ  => "Ȥ * -1000  # Where the `"` can be any base 95 number.
+¤¤¤"Ȥ => "Ȥ * -10000 # Where the `"` can be any base 95 number.
+...
+```
+
+Also, since `¤¤!ȥ` would be the same as `¤¤ȥ` we can have even more quick references to numbers:
+```
+¤!ȥ   => 0.01
+¤¤!ȥ  => 0.001
+¤¤¤!ȥ => 0.0001
+...
+¤!Ȥ   => -0.01
+¤¤!Ȥ  => -0.001
+¤¤¤!Ȥ => -0.0001
+...
+```
+
+#### Examples
+
+```
+“*”ȥ => 10
+*ȥ   => 10
+*Ȥ   => -10
+¶Ȥ   => -0.5
+*¶Ȥ  => -10.5
+"\ȥ  => 250
+```
 
 ### Strings
 
