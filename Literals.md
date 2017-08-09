@@ -4,7 +4,7 @@
 
 ### Numbers
 
-__Number__ objects are created by converting a __String__ literal into a numeric value. This is done using the `ȥ` token which will take the top of the stack and convert the object into a numeric value and push on a __Number__ object. Now, if the following script is ran `“-10.5”ȥ` then the output will not be `-10.5` but instead the number `1073579251` will created. This is because the _printable_ characters from `¤` to `~` represent digits for a base 95 number. Therein, to create the number `10` it is `“*”ȥ`.
+__Number__ objects are created by converting a __String__ literal into a numeric value. This is done using the `ȥ` token which will take the top of the stack and convert the object into a numeric value and push on a __Number__ object. Now, if the following script is ran `“-10.5”ȥ` then the output will not be `-10.5` but instead the number `1073579251` will be created. This is because the _printable_ characters from `¤` to `~` represent digits for a base 95 number. Therein, to create the number `10` it is `“*”ȥ`.
 
 For negative numbers, the token `Ȥ` can be used instead. This will either turn a number negative or convert a __String__ object into a __Number__ as a negative number using base 95 conversion. In order to get decimal numbers, the character `¶` can be used which will be counted as the decimal point. (Currently all other `¶` will be ignored).
 
