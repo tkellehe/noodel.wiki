@@ -66,7 +66,7 @@ __String__ literals start with `“` and end with `”` where any of the followi
 ```
 ¶¤!"#$%&'()*+,-./0123456789:;<=>?@ABCDEFGHIJKLMNOPQRSTUVWXYZ[\]^_`abcdefghijklmnopqrstuvwxyz{|}~
 ```
- > Called the _printables_.
+ > These characters are called the _printables_.
 
 When instantiating a __String__ object it will be pushed to the top of the stack. The characters `¤` and `¶` will be interpreted as a space and a new-line respectively. This is because the <code> </code> character is used for separating characters to prevent concatenating commands which can be used to separate __String__ literals. Also, the `\n` character is a much more complicated it deserves its own [page]().  
 
