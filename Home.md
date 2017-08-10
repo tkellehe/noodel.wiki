@@ -15,3 +15,5 @@ _Noodel_ (pronounced _"Noodle"_) is a code-golfing language designed for ASCII a
  * [Expressions]()
  * [Compression]()
  * [Auto Complete]()
+ * [New Lines]()
+ * [Timing]()
