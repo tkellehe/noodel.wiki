@@ -56,6 +56,7 @@ Also, since `¤¤!ȥ` would be the same as `¤¤ȥ` we can have even more quick 
 ¶Ȥ   => -0.5
 *¶Ȥ  => -10.5
 "\ȥ  => 250
+¤9ȥ  => 2500
 ```
 
 ### Strings
