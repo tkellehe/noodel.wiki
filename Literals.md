@@ -10,7 +10,11 @@ For negative numbers, the token `Ȥ` can be used instead. This will either turn 
 
 #### Simple Number Golfing
 
-Since a number will always be a string followed by either `ȥ` or `Ȥ`, these tokens will consume all _printable_ characters preceding up to a _non-printable_ character or the start of the program. The single `¶` is just a decimal by itself therein will produce zero. So, instead _Noodel_ will interpret as the value `0.5` or the string `¶%`. Since `¤ȥ` and `¤Ȥ` both produce zero, _Noodel_ will interpret `¤Ȥ` as `100` or the string `!%`. To make use of even more `¤` being present that do not change the resulting value, the following is done:
+Since a number will always be a string followed by either `ȥ` or `Ȥ`, these tokens will consume all _printable_ characters preceding up to a _non-printable_ character or the start of the program. The single `¶` is just a decimal by itself therein will produce zero. So, instead _Noodel_ will interpret as the value `0.5` or the string `¶%`.
+
+#### Less Simple Number Golfing
+
+Since `¤ȥ` and `¤Ȥ` both produce zero, _Noodel_ will interpret `¤Ȥ` as `100` or the string `!%`. To make use of even more `¤` being present that do not change the resulting value, the following is done:
 
 ```
 ¤ȥ   => 0
