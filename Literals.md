@@ -81,7 +81,13 @@ Since this is a code-golfing language, there are shorter ways to do strings. The
 ### Examples
 
 ```
-“Hello,¤world!”Hello,¤world!”“Hello,¤world! Hello,¤world!
+“Hello,¤world!” => Hello, world!
+Hello,¤world!”  => Hello, world!
+“Hello,¤world!  => Hello, world!
+Hello,¤world!   => Hello, world!
 ```
 
 ### Arrays
+
+__Array__ objects are created by morphing objects on the stack. The most basic way to create an __Array__ object is by
+taking everything currently on the stack and turning it into an __Array__ object.
