@@ -76,7 +76,7 @@ When instantiating a __String__ object it will be pushed to the top of the stack
 
 #### Simple String Golfing
 
-Since this is a code-golfing language, there are shorter ways to do strings. The first and most simplest being that if just the starting `“` is present, the parser will continue to consume all _printable_ characters until a _non-printable_ character or end of the program is found. The second is by ending a stream of _printable_ characters with the `”` which will take all _printable_ characters preceding up to a _non-printable_ or start of the program. The last way is that the _printable_ characters `¤` and `¶` are only used when creating __String__ objects. Therein, if they are present in a continuous stream of _printable_ characters, the opening and closing quotes are not need for the __String__ literal.
+Since this is a code-golfing language, there are shorter ways to do strings. The first and most simplest being that if just the starting `“` is present, the parser will continue to consume all _printable_ characters until a _non-printable_ character or end of the program is found. The second is by ending a stream of _printable_ characters with the `”` which will take all _printable_ characters preceding up to a _non-printable_ or start of the program. The last way is that the _printable_ characters `¤` and `¶` are only used when creating __String__ objects. Therein, if they are present in a continuous stream of _printable_ characters, the opening and closing quotes are not needed for the __String__ literal.
 
 ### Examples
 
