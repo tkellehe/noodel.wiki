@@ -89,5 +89,9 @@ Hello,¤world!   => Hello, world!
 
 ### Arrays
 
-__Array__ objects are created by morphing objects on the stack. The most basic way to create an __Array__ object is by
-taking everything currently on the stack and turning it into an __Array__ object.
+__Array__ objects are created by morphing objects on the stack. The most basic way to create an __Array__ object is by grouping a set of literals.
+ > Then maybe can have shortcuts to get from stack? Might be better to just grab everything on stack up to some point...
+
+```
+⁽!ȥ"ȥ#ȥ$ȥ⁾ => [1, 2, 3, 4]
+```
